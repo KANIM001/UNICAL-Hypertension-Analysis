@@ -2,8 +2,9 @@
 
 Analysis of blood pressure screening data from 160 students, using Excel for cleaning and Power BI for the dashboard.
 
-## Dashboard
-![Dashboard](dashboard.png)
+<img width="671" height="376" alt="DASHBOARD" src="https://github.com/user-attachments/assets/9603a612-d83d-4b49-ae91-31f606961116" />
+
+
 
 ## Key findings
 - 29 of 160 students (18.1%) were hypertensive: 19 Stage 1 and 10 Stage 2
